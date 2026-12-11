@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The word may be empty, may use either sign, and may represent a link with several components or smaller braid index.",
+      "clause": "closed-four-braid-scope",
+      "conclusion": "The contrapositive of the published implication requires an allowed actual row for every such closure.",
+      "definitions": "The three zero-based generator positions represent the three adjacent pairs of four strands. The seam matching closes the word.",
+      "dependencies": "Braid stabilization preserves the closure as a link. Remark 2.1 relates framed degrees to oriented degrees using diagram writhe, so changing the presentation translates the corresponding framed degrees uniformly.",
+      "hypotheses": "A four-strand presentation gives braid index at most four. Every link of index at most four has such a presentation after stabilization.",
+      "nonvacuity": "The empty word presents the four-component unlink with a nonzero extreme row. The domain also includes nonempty signed presentations.",
+      "quantifiers": "The target quantifies over every finite word of signed Artin generators on four strands and every integer quantum index.",
+      "scope_and_credit": "The source is the complete link-level conjecture in Section 9.1 by Przytycki and Silvero. Both directions of the presentation equivalence apply.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A crossingless word has four circles. Outside the range of state weights the stage basis is empty, including the initial incoming stage.",
+      "clause": "unreduced-integral-cube",
+      "conclusion": "Integral linear isomorphism to the finite free modules expresses the stated abelian group type and detects possible torsion.",
+      "definitions": "Merges multiply the labels, with the unit acting as identity and the square of X zero. A split sends the unit to the sum of the two singly marked outputs and sends X to the doubly marked output.",
+      "dependencies": "Section 2 uses the parity of later B-smoothings and the target counts earlier B-smoothings. In a state with m B-smoothings the two signs differ by the factor minus one to the power m, which is absorbed by a uniform sign change in each chain group.",
+      "hypotheses": "The row predicates require defined matrices and square-zero composite maps wherever they refer to the corresponding homology.",
+      "nonvacuity": "Actual enhanced states and the unit label supply integral generators before passing to homology, even for the empty braid word.",
+      "quantifiers": "All states and all integral enhanced generators in each homological degree enter the row, with a differential on every available cube edge.",
+      "scope_and_credit": "Sections 2 and 4 of the authors’ paper supply the conventions. The standalone target represents them with matching and sparse-linear-map definitions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All degrees outside the represented parity or the bounded range of framed degrees have zero chain group and hence zero homology.",
+      "clause": "graded-kernel-image",
+      "conclusion": "An integer-linear equivalence at each degree establishes the required integral group structure degree by degree.",
+      "definitions": "The row in each homological degree is the kernel of the outgoing map modulo the image of the incoming map inside that kernel.",
+      "dependencies": "The definitions use integer Finsupp modules, LinearMap.ker and LinearMap.range, and the module quotient supplied by Mathlib.",
+      "hypotheses": "A square-zero witness ensures that the incoming image lies in the outgoing kernel. A defined matrix is required in every stage.",
+      "nonvacuity": "The quotient construction keeps nonzero cycles when their classes survive the incoming image, as they do in the four-component unlink.",
+      "quantifiers": "The rank alternative ranges over every natural number of one-smoothings, including indices with empty chain groups.",
+      "scope_and_credit": "The quotient is the integral unreduced framed homology used in Section 2 of Przytycki and Silvero, reindexed by the B-smoothing count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A potential extreme row can be acyclic. The first nonzero row may occur after several empty or acyclic framed quantum degrees.",
+      "clause": "actual-extreme-row",
+      "conclusion": "The extremal selection gives the first homologically nonzero row in increasing framed quantum order.",
+      "definitions": "A nontrivial quotient has two distinct elements in some degree. An empty basis or an all-zero computed rank row encodes vanishing.",
+      "dependencies": "The grading identity reverses internal quantum order. The row predicates use the integral quotient and verify the relevant matrix and square-zero conditions.",
+      "hypotheses": "The candidate itself has nonzero homology. Every larger internal index has zero homology, including any supported acyclic rows.",
+      "nonvacuity": "The empty word has nonzero homology and finite quantum support. The fixed eleven-crossing witness also realizes the nonzero and extremality premises.",
+      "quantifiers": "The target considers each integer quantum candidate and requires vanishing at every strictly greater internal index.",
+      "scope_and_credit": "Section 9.1 and Corollary 9.2 identify the link-level row. Remark 2.2 explains the potential vanishing at the diagram-level extreme grading.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The internal index is allowed to be negative, and the label enumeration requires the parity and the possible number of marked circles.",
+      "clause": "grading-conversion",
+      "conclusion": "The framed quantum degree is c plus ten minus twice the internal index, so maximizing the internal index minimizes the framed degree.",
+      "definitions": "If the B-smoothing count is m, the framed homological degree is c minus twice m. The internal quantum index is m plus five plus u minus v.",
+      "dependencies": "Section 2 uses the A-minus-B count and adds twice the enhancement sum. Remark 2.1 gives the conversion from the normalized oriented gradings.",
+      "hypotheses": "The labels one and X have framed enhancement signs minus one and plus one, respectively. Quantum and homological comparisons use the framed indices.",
+      "nonvacuity": "The empty word already has several supported internal quantum indices, so the order conversion has actual diagram instances.",
+      "quantifiers": "Every enhanced resolution contributes at the framed degrees determined by its crossing state and circle labels.",
+      "scope_and_credit": "The constant five belongs to the reindexing in the Lean cube. The grades specified in the source are recovered by the displayed affine relation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two groups may occupy the same degree, where their ranks add. The endpoints one and three are admitted. The zero group is retained from Corollary 1.6 and the actual row is nonzero by its premise.",
+      "clause": "allowed-graded-types",
+      "conclusion": "The alternatives exhaust zero, one shifted copy of the integers, and the two graded free summands described in Corollary 1.6.",
+      "definitions": "A singleton occupies one framed degree. The two-block case adds a rank-one contribution and a second free contribution in the indicated degrees.",
+      "dependencies": "Framed homological reindexing reverses the order of the stage indices. An integral linear equivalence requires the claimed group type at every stage.",
+      "hypotheses": "The singleton framed degree is at least the other framed degree, which becomes the less-than-or-equal condition on the corresponding stage indices.",
+      "nonvacuity": "A rank-one actual extreme row occurs for the four-component unlink. The two-block formula expresses both distinct and coincident degrees.",
+      "quantifiers": "The allowed ranks are prescribed in every homological degree. Locations of the summands are existential and the second multiplicity ranges from one to three.",
+      "scope_and_credit": "Corollary 1.6 supplies the original graded list cited by the Section 9.1 conjecture. Its unrestricted integer grading is preserved on supported degrees.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Links of braid index below four are included by stabilization. Acyclic potential rows impose no extra assumption on a presentation.",
+      "clause": "conjecture-conclusion",
+      "conclusion": "The conclusion that braid index exceeds four is equivalent to requiring the allowed list on closures of all four-strand words.",
+      "definitions": "The hypothesis of the paper’s implication is a first nonzero integral row outside the allowed graded list.",
+      "dependencies": "The equivalence uses braid stabilization and invariance of braid index and framed order under uniform grading translations.",
+      "hypotheses": "The original implication requires no Khovanov adequacy hypothesis. The contrapositive requires only a four-strand presentation and the identified actual row.",
+      "nonvacuity": "A single four-strand presentation with a forbidden actual row suffices to negate the universally quantified condition.",
+      "quantifiers": "The published implication applies to each link. The contrapositive and braid stabilization yield the target quantifiers over all signed four-strand braid words and every candidate extreme index.",
+      "scope_and_credit": "Przytycki and Silvero posed the conjecture in the 2023 preprint. Corollary 9.2 proves the partial adequacy obstruction, and Trureturing records the later integral refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "044e27ba344faafe096b196be13a7ecbcb385b57eacdb4e83adf4543151913dd",
+  "repository": "lean4human/L4H-20261211-001359-4AAF-PrzytyckiSilveroFourBraidExtremeKhovanov",
+  "reviewer_operation": "site-review-SvwxlStnle7ZKgW4ltMKV5LAsVKJaicKpkCk8PJLipw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first paragraph of Section 9.1 states the link-level implication, Corollary 1.6 supplies the entire graded list, and Section 2 and Remarks 2.1 and 2.2 supply the homology and grading conventions. Corollary 9.2 identifies the row as the lowest nonzero one and proves the obstruction for B-adequate four-strand presentations. The frozen target uses the contrapositive and stabilization, representing all four-strand words, both crossing signs, every quantum index, integral kernel modulo image, and both equal and unequal degrees in the allowed list.",
+  "source_digest": "cd71649b38a7bcddbb4999448acf520e61b3adacf35a995686a57927f8899830",
+  "target_id": "proposition"
+}
