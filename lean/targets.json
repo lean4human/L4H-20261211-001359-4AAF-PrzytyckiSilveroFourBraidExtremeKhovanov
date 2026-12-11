@@ -24,6 +24,30 @@
           "value": "若猜想成立，链环的实际极端整数 Khovanov 同调行可用于给出辫指数的下界。该命题检验在辫图的潜在极端量子分次已证明的限制，是否也适用于闭包链环的首个非零行。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty word is the four-component unlink, and the stage before the first differential is empty. The list includes zero and allows the two free summands to occupy one degree.",
+        "correspondence": {
+          "conclusion": "The allowed graded groups exhaust the first nonzero row of every four-strand closure if and only if the braid-index implication holds.",
+          "correspondence": "The framed quantum degree is the crossing count plus ten minus twice the internal quantum index. The framed homological degree is the crossing count minus twice the number of B-smoothings. Taking the largest nonzero internal index and the smaller stage for the larger framed degree preserves the source orders.",
+          "definitions": "The signed matching cube with unit and X labels gives the unreduced integral homology through the kernel modulo image in each quantum and homological degree.",
+          "hypotheses": "The paper uses the first nonzero row and the alternatives of Corollary 1.6. The contrapositive assumes a four-strand presentation and has no adequacy requirement.",
+          "reviewer": "site-review-SvwxlStnle7ZKgW4ltMKV5LAsVKJaicKpkCk8PJLipw",
+          "scope": "The entire link-level conjecture at the opening of Section 9.1 is reviewed against the published conventions and the full list, including equal homological degrees.",
+          "source_statement": "Section 9.1 of arXiv version 2305.18648v1 asks whether a link with a forbidden first nonzero integral Khovanov row must have braid index greater than four."
+        },
+        "dependencies": "The standalone target imports Mathlib. External mathematical correspondence uses the framed cube conventions in Sections 2 and 4 and braid stabilization. Trureturing supplies the separate proof submission.",
+        "domains": "The signed generator positions form a set of three adjacent pairs. Words may have any finite length, and quantum indices range over all integers.",
+        "evidence": {
+          "audit_sha256": "24c86e84fd23760794f5eb82265191b8ff49c34d5ac87dfef4ed5d0d16368f42",
+          "owner_pull_request": 1,
+          "proposal_sha256": "044e27ba344faafe096b196be13a7ecbcb385b57eacdb4e83adf4543151913dd"
+        },
+        "nonvacuity": "The four-component unlink realizes the row premises. In the fixed witness the two potential higher rows vanish and the next row is nonzero.",
+        "preparer": "site-publication-f0debae36bea3fa589273167a2e21851a6ce60ec",
+        "reviewer": "site-review-SvwxlStnle7ZKgW4ltMKV5LAsVKJaicKpkCk8PJLipw",
+        "source_sha256": "cd71649b38a7bcddbb4999448acf520e61b3adacf35a995686a57927f8899830",
+        "target_digest": "d052cd233b3481b6e2a9ed60e3f116779c7fef402a5834f48da57a9741d87de3"
+      },
       "source": {
         "authors": [
           "Józef H. Przytycki",
@@ -35,7 +59,7 @@
         "revision": "f0debae36bea3fa589273167a2e21851a6ce60ec",
         "sha256": "cd71649b38a7bcddbb4999448acf520e61b3adacf35a995686a57927f8899830"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d052cd233b3481b6e2a9ed60e3f116779c7fef402a5834f48da57a9741d87de3"
     }
   }
