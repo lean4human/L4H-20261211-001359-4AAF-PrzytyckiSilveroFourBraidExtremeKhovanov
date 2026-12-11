@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-001359-4AAF-PrzytyckiSilveroFourBraidExtremeKhovanov",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $L$ be a link, and let $j_{\\mathrm{act}}$ be the least quantum grading with $\\operatorname{Kh}^{*,j_{\\mathrm{act}}}(L;\\mathbb Z)\\ne 0$ in the paper’s framed grading convention. Suppose this row, as a homologically graded abelian group, is not isomorphic to any of\n$$\n0,\\qquad \\mathbb Z[k],\\qquad\n\\mathbb Z[k]\\oplus\\mathbb Z^{r}[i]\n\\quad (k,i\\in\\mathbb Z,\\ k\\ge i,\\ 1\\le r\\le 3).\n$$\nThen the braid index of $L$ is greater than four.",
+          "title": "Przytycki and Silvero’s conjecture on the extreme Khovanov homology of four-braid closures",
+          "value": "The assertion would give a lower bound on braid index from the actual extreme integral Khovanov row. It tests whether a restriction proved at the diagram’s potential extreme grading persists at the first nonzero row of its link."
+        },
+        "zh": {
+          "statement": "设 $L$ 为链环。在原文的带标架分次约定下，设 $j_{\\mathrm{act}}$ 为使 $\\operatorname{Kh}^{*,j_{\\mathrm{act}}}(L;\\mathbb Z)\\ne 0$ 的最小量子分次。若该行作为按同调度数分次的阿贝尔群，不同构于下列任一型式\n$$\n0,\\qquad \\mathbb Z[k],\\qquad\n\\mathbb Z[k]\\oplus\\mathbb Z^{r}[i]\n\\quad (k,i\\in\\mathbb Z,\\ k\\ge i,\\ 1\\le r\\le 3),\n$$\n则 $L$ 的辫指数大于四。",
+          "title": "Przytycki 与 Silvero 关于四股辫闭包极端 Khovanov 同调的猜想",
+          "value": "若猜想成立，链环的实际极端整数 Khovanov 同调行可用于给出辫指数的下界。该命题检验在辫图的潜在极端量子分次已证明的限制，是否也适用于闭包链环的首个非零行。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Józef H. Przytycki",
+          "Marithania Silvero"
+        ],
+        "locator": "arXiv:2305.18648v1, Section 9.1, opening paragraph, p. 36. Corollary 1.6, p. 3, and Section 2, pp. 4–5.",
+        "path": "README.md",
+        "prior_credit": "Przytycki and Silvero posed the conjecture in 2023 and proved the diagram-level result. Trureturing records an integral counterexample for the closure of a specific four-strand braid. Historical priority of that counterexample has not been established.",
+        "revision": "f0debae36bea3fa589273167a2e21851a6ce60ec",
+        "sha256": "cd71649b38a7bcddbb4999448acf520e61b3adacf35a995686a57927f8899830"
+      },
+      "state": "preparing",
+      "target_digest": "d052cd233b3481b6e2a9ed60e3f116779c7fef402a5834f48da57a9741d87de3"
+    }
+  }
 }
